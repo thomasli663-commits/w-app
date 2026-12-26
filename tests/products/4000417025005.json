@@ -1,0 +1,28 @@
+{
+  "code": "4000417025005",
+  "errors": [],
+  "product": {
+    "brands": "Ritter Sport",
+    "code": "4000417025005",
+    "nutriments": {
+      "energy-kcal_100g": 496,
+      "energy-kj_100g": 2069,
+      "energy-kcal_unit": "kcal",
+      "proteins_100g": 7,
+      "carbohydrates_100g": 52,
+      "fat_100g": 27
+    },
+    "nutrition_data": "on",
+    "nutrition_data_prepared_per": "100g",
+    "product_name": "RITTER SPORT marsepein",
+    "product_name_de": "Marzipan",
+    "product_name_en": "Marzipane chocolate"
+  },
+  "result": {
+    "id": "product_found",
+    "lc_name": "Produkt gefunden",
+    "name": "Product found"
+  },
+  "status": "success",
+  "warnings": []
+}

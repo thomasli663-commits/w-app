@@ -1,0 +1,28 @@
+{
+  "code": "20003166",
+  "errors": [],
+  "product": {
+    "brands": "Crownfield",
+    "code": "20003166",
+    "nutriments": {
+      "energy-kcal_100g": 372,
+      "energy-kj_100g": 1566,
+      "energy-kcal_unit": "kcal",
+      "proteins_100g": 13.5,
+      "carbohydrates_100g": 58.7,
+      "fat_100g": 7
+    },
+    "nutrition_data": "on",
+    "nutrition_data_prepared_per": "100g",
+    "product_name": "FLOCONS D'AVOINE",
+    "product_name_de": "Haferflocken",
+    "product_name_en": "FLOCONS D'AVOINE"
+  },
+  "result": {
+    "id": "product_found",
+    "lc_name": "Produkt gefunden",
+    "name": "Product found"
+  },
+  "status": "success",
+  "warnings": []
+}
