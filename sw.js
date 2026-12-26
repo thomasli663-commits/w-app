@@ -2,7 +2,7 @@
 // written by tools/release.mjs whenever a file changes.
 
 /* release:start */
-const VERSION = "129c80d18802";
+const VERSION = "8dca7719f18b";
 const FILES = [
   "./",
   "manifest.webmanifest",

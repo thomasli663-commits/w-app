@@ -241,7 +241,7 @@ const STEPS = [
   html`Open the <b>Shortcuts</b> app and tap <b>+</b>. Tap the name at the top, choose <b>Rename</b>, and call it <b>${SHORTCUT}</b>.`,
   html`Search for <b>Find Health Samples</b> and add it. Set the type to <b>Active Energy</b>.`,
   html`Tap <b>Add Filter</b>: <b>Start Date</b>, <b>is in the last</b>, <b>14 days</b>. If more than one device counts your calories, add a second filter: <b>Source</b> is the app of your watch.`,
-  html`Set <b>Group by</b> to <b>Day</b> and the unit to <b>kcal</b>.`,
+  html`Set <b>Group By</b> to <b>Day</b> and the unit to <b>kcal</b>.`,
   html`Add the action <b>Text</b>. Put in the variable <b>Health Samples</b> twice, on two lines. Tap the first one and choose <b>Start Date</b>, the second one and choose <b>Value</b>.`,
   html`Add the action <b>Copy to Clipboard</b>. It takes the text by itself.`,
   html`Tap the play button once and allow the access to Apple Health.`,

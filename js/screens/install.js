@@ -7,8 +7,8 @@ export const Install = () => html`
       <img class="app-icon" src="icons/icon-192.png" alt="" width="84" height="84" />
       <h1>Put W app on your Home Screen</h1>
       <ol class="steps">
-        <li>Tap <b>Share</b> <${Icon} name="share" /> at the bottom. If you don't see it, tap <b>•••</b> first.</li>
-        <li>Scroll down and tap <b>Add to Home Screen</b>, then <b>Add</b>.</li>
+        <li>Tap <b>•••</b> next to the address, then <b>Share</b> <${Icon} name="share" />.</li>
+        <li>Scroll down and tap <b>Add to Home Screen</b>. Leave <b>Open as Web App</b> on and tap <b>Add</b>.</li>
         <li>Open <b>W app</b> from its icon.</li>
       </ol>
       <p class="quiet-text">This has to be in Safari. Everything else happens in the app.</p>
