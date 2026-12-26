@@ -60,9 +60,9 @@ export function Today({ app }) {
           </button>
         `,
       )}
-      ${app.isEmpty()
-        ? html`<div class="padded"><${Button} kind="outlined" wide onClick=${() => nav.open("Data")}>Bring my data from the Pixel<//></div>`
-        : html`<button class="row your-data" onClick=${() => nav.open("Data")}><span class="grow quiet-text">Backup</span><span class="small quiet-text">${app.lastBackup()}</span></button>`}
+      <button class="row your-data" onClick=${() => nav.open("Data")}>
+        <span class="grow quiet-text">Backup</span><span class="small quiet-text">${app.lastBackup()}</span>
+      </button>
     </div>
     <footer class="today-actions">
       <${Button} kind="quiet" onClick=${() => nav.open("Meals")}>Meals<//>

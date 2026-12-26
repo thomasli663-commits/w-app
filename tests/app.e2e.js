@@ -95,7 +95,7 @@ const steps = {
 
   async "data from the Pixel, undo, and everything still there after a restart"() {
     const { page, screen, tap, shows } = await openApp();
-    await tap("Bring my data from the Pixel");
+    await screen.getByText("Backup").click();
     await screen.locator("input[type=file]").setInputFiles(join(ROOT, "tests/android-backup.json"));
     await shows("In this file");
     await tap("Bring it in");
@@ -171,7 +171,7 @@ const steps = {
     const installed = await openApp({ userAgent }, (page) =>
       page.addInitScript(() => Object.defineProperty(Navigator.prototype, "standalone", { get: () => true })),
     );
-    await installed.shows("Bring my data from the Pixel");
+    await installed.shows("Nothing yet today");
   },
 };
 
